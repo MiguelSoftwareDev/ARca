@@ -1,4 +1,3 @@
--- ARca - modelo de auditoria para SQLite.
 CREATE TABLE IF NOT EXISTS eventos_fila (
     id_evento INTEGER PRIMARY KEY,
     atendimento_id INTEGER NOT NULL,

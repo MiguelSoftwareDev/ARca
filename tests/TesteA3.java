@@ -34,7 +34,7 @@ public final class TesteA3 {
         conferir(Fila.lista(p,"M","Sala 01").get(0)==2,"P1 não perde prioridade por aging");
         espera(p,2,"M",0,"Sem preferência","P2");
         conferir(Fila.lista(p,"M","Sala 01").get(0)==2,"P2 não perde prioridade por aging");
-        // Reuse an administrative waiting state to audit a dequeue.
+
         espera(p,1,"G",40,"Sem preferência","P3");
         Fila.etapa(p,1,"R","funcionario123");
         conferir(Fila.numero(p,"auditoria.total")==1,"evento de desenfileiramento registrado");
